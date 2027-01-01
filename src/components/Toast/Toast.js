@@ -18,7 +18,7 @@ const ICONS_BY_VARIANT = {
     error: AlertOctagon,
 };
 
-function Toast({ variant, deleteMe, children }) {
+function Toast({ variant, deleteMe, id, children }) {
     const Icon = ICONS_BY_VARIANT[variant];
     return (
         <div className={`${styles.toast} ${styles[variant]}`}>
@@ -28,7 +28,7 @@ function Toast({ variant, deleteMe, children }) {
             <p className={styles.content}>
                 {children}
             </p>
-            <button className={styles.closeButton} onClick={deleteMe}>
+            <button className={styles.closeButton} onClick={() => deleteMe(id)}>
                 <X size={24} />
                 <VisuallyHidden>Dismiss message</VisuallyHidden>
             </button>
