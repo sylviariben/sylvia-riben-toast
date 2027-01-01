@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Your Extension",
+  "version": "1.0.0",
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "toast.png",
+        "assets/*",
+        "styles/*"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
